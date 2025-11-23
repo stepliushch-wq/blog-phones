@@ -1,0 +1,47 @@
+.Logo {
+    height: 140px;
+}
+.Header {
+    padding: 5px;
+    text-align: center;
+    background-color: black;
+    margin-bottom: 50px;
+}
+body {
+    background-color: lightgray;
+    font-family: "Fira Sans Condensed", sans-serif;
+}
+.Card {
+    background-color: white;
+    width: 500px;
+    padding: 15px;
+    margin: 0 auto;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+.card-img {
+    width: 100%;
+}
+.Footer {
+    background-color: black;
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.social {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    display: inline-block;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0,5s;
+}
+.social:hover {
+    background-color: yellow;
+    border-radius: 10px;
+}
